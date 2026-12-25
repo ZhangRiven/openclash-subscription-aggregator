@@ -1,0 +1,20 @@
+# Router output and backups do not belong in a public skill.
+*.yaml
+*.yml
+!agents/openai.yaml
+*.log
+*.db
+*.json
+*.uci
+prepared.sha256
+manifest
+*.bak*
+*.key
+*.pem
+*-local
+.env*
+*.tar*
+*.zip
+work/
+tmp/
+oc-aggregate.*/

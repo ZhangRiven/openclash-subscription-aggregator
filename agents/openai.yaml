@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClash 订阅聚合"
+  short_description: "整合多个 OpenClash 订阅，在线生成分流规则并在路由器本地接入全部节点"
+  default_prompt: "使用 $openclash-subscription-aggregator 只读检查我的 OpenClash 订阅，给出保留全部节点的聚合方案，先不部署。"
